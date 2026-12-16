@@ -1,0 +1,99 @@
+name = "AlohaBound"
+version = "0.5.0"
+defaultTargets = ["AlohaBound"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.1"
+
+[[lean_lib]]
+moreLeanArgs = ["-DwarningAsError=true"]
+name = "AlohaBound"
+srcDir = "src"
+roots = [
+  "AccessBlock", "AccessScript", "Account", "ActiveStep", "ActualHistory", "ActualTicket",
+  "AdaptiveRandom", "AllDegrees", "AllPanels", "AllTickets", "Allowance", "AlohaBound",
+  "Analytic", "Area", "ArrowTicket", "AssetBounds", "AwayPair", "AwayTriple", "BasicCaps",
+  "BernProgram", "BernProgramProof", "Bernstein", "BillColumn", "BinChange", "BinIntegral",
+  "BinaryCleanup", "BirthCases", "BirthMass", "BirthOrders", "BirthPanels", "BirthStep",
+  "BitDigits", "BoostedTrace", "BothAway", "BothCaps", "BothMeet", "BothVolumes", "BoxSteps",
+  "Candidates", "CanonicalHalfLine", "CanonicalPoisson", "Catalog", "CausalHistory",
+  "CausalInput", "CausalMean", "CausalProbability", "CertifiedAccess", "CertifiedClearing",
+  "CertifiedInterval", "CertifiedPrices", "CertifiedStop", "CertifiedWindow", "CheckedRows",
+  "ChoiceBits", "ChronologicalBox", "ChronologicalOrders", "ChronologicalTable", "Chronology",
+  "CleanupCut", "Clearance", "Clearing", "ClearingIdentity", "ClockLoss", "ClockPanels",
+  "ClockRace", "ClockTotal", "ClosedCost", "ClosingAmounts", "CloudLabels", "Coincidence",
+  "ColumnMove", "CommonLine", "Compensated", "Condition", "CoreOld", "CorePrices", "CoreRoles",
+  "CoreTriple", "CountBias", "CountMoments", "Counting", "CrossArea", "CrossEmpty",
+  "CrossExpand", "CrossGroups", "CrossIndex", "CrossIntegral", "CrossKernel", "CrossLength",
+  "CrossOne", "CrossPrice", "CrossPrivate", "CrossRate", "CrossRestore", "CrossShape",
+  "CrossSize", "CrossSource", "CrossTriple", "CrossWord", "CutOrders", "Deletion",
+  "DeliveryTimes", "Directions", "Discounts", "Discrete", "EndpointTests", "EntropyMean",
+  "Erasure", "Events", "ExchangeFunding", "Exhaustion", "ExpMoments", "ExpectedTime",
+  "ExponentialData", "ExponentialProof", "ExtendedBound", "Extensions", "FaceProduct",
+  "FiniteEstimate", "FinitePolicy", "FirstCase", "FirstCases", "FirstClearance", "FirstCount",
+  "FirstDelivery", "FirstMarks", "Flow", "FlowTree", "Forced", "ForgetClock", "FreeWindow",
+  "FreshCoins", "FreshCoordinate", "FullCertificate", "Funding", "Gain", "GainFormula",
+  "GraphCase", "GraphPrices", "GroupMiss", "HalfCounts", "HalfLineRate", "History",
+  "HitBounds", "HitIntegral", "HitSlices", "Increasing", "IndependentPart", "InfiniteScript",
+  "Information", "InsertCount", "InsertIdentity", "InsertTriple", "IntegralGap", "Interior",
+  "InteriorClose", "InteriorFree", "InteriorFresh", "InteriorOld", "InteriorPartners",
+  "InteriorParts", "InteriorTriple", "IntervalClearing", "InverseMass", "JoinedGroups",
+  "JointCharges", "JointRun", "LabelLaw", "LargeTail", "LeafReference", "LeafScore",
+  "LeafTrue", "Ledger", "LevelCosts", "Local", "LocalLaw", "LogChecks", "LogConstants",
+  "LogCurvature", "LogData", "LogTests", "Logs0", "Logs1", "Logs2", "Logs3", "Logs4",
+  "MarkDraw", "MarkedStage", "MatchLabels", "Matching", "Matrices", "Mecke", "MeckeCompare",
+  "MeckeIntegral", "MeshData", "MixedWithdrawal", "MoreGroups", "Nodes", "NodesBase",
+  "NormalCore", "NormalPanels", "Normalizer", "NormalizerChord", "NormalizerTerms",
+  "NullDebit", "NumericCast", "Observation", "Occupants", "Occurrences", "Offers",
+  "OldCollision", "OldSlots", "OldVolumes", "OldWindow", "OneLineChoice", "OneMixed",
+  "OneTariff", "OnlineAloha", "OnlineCoins", "OppositeWitness", "OrderStep", "OrderedSample",
+  "OtherCases", "Outgoing", "OutsidePair", "Overlap", "Packed", "PackedDigits",
+  "PackedMeaning", "PackedOps", "PacketSample", "PairBalance", "PairBox", "PairCount",
+  "PairTransfers", "PairValue", "PanelChoice", "PanelData", "PartnerCharge", "Partners",
+  "PastCaps", "PastCost", "PastWindow", "PathBound", "PathEval", "PathFunding", "PathLeaves",
+  "PathState", "PathStep", "PaymentTable", "PointBounds", "PoissonDiagonal", "PoissonMean",
+  "PoissonOps", "PoissonSeries", "PoissonSplit", "PoissonWindow", "PolynomialCertificate",
+  "Population", "PositionLaw", "PowerBounds", "PrefixAssets", "PrefixBalance", "PrefixClose",
+  "PrefixDelivery", "PrefixFacts", "PrefixOffer", "PrefixPayout", "PrefixTable", "PriceBlend",
+  "PriceCriteria", "PriceLift", "PricePanels", "PrivateAccess", "PrivateRandom", "Products",
+  "Protocol", "PublicClock", "PublicStop", "PublicTape", "PublicTree", "PublicWord",
+  "PullScript", "Quadratic", "QuadraticChord", "Qualification", "RandomClearing", "Rates",
+  "RealHistory", "RealMesh", "RealNull", "RealPrices", "RealSlot", "RealizedCoins", "Record",
+  "RecordPast", "Rectangle", "RectangleLaw", "ReferenceCell", "ReferenceWeights", "Refresh",
+  "RefundIntegral", "RefundSize", "Remainder", "Rendering", "RepeatCost", "RepeatStage",
+  "Replacement", "ReplicaLaw", "Requests", "Requirements", "Reroute", "Reserve",
+  "ReserveApply", "ReserveCaps", "ReserveDebit", "ReserveKernel", "ReserveLengths",
+  "ReserveNet", "ReserveRegion", "ReserveTrace", "ResidualMix", "Role", "RoleAlone",
+  "RoleCategory", "RoleCounts", "RoleDeficit", "RoleExcluded", "RoleLedger", "RoleLimits",
+  "RoleOptions", "RoleOrigin", "RoleSeparate", "RoleTogether", "RoleTotals", "RoleTypes",
+  "RoleWidth", "RoughBound", "RoundClocks", "Rows00", "Rows01", "Rows02", "Rows03", "Rows04",
+  "Rows05", "Rows06", "Rows07", "Rows08", "Rows09", "Rows10", "SampleCount", "SampleIdentity",
+  "SampleOperations", "ScalarData", "ScalarEval", "ScalarModel", "ScalarSums", "Schedule",
+  "ScorePath", "ScoreReduction", "ScriptBins", "ScriptTree", "SeedPolicy", "SeedTime",
+  "SeedVolume", "Selection", "SeriesProof", "Shape", "SharedOrigin", "SidePrice",
+  "SingleGroup", "SlotBand", "SlotCaps", "SlotCost", "SlotGraph", "SlotRows", "SlotScore",
+  "SmallTail", "Special", "StepBounds", "StoppedBound", "StoppedSeed", "Stopping",
+  "StoppingLaw", "StripProcess", "SuccessKernel", "Survivor", "SurvivorBalance",
+  "SurvivorDrop", "SurvivorIntegral", "SurvivorMoves", "SurvivorPrices", "SurvivorRegion",
+  "SwapLabels", "Switch", "Table", "TagCosts", "TailMixed", "TailPrices", "TailProfiles",
+  "TailRows", "Tally", "TeamCoins", "TerminalCells", "TerminalGain", "TerminalTotals",
+  "Tests00", "Tests01", "Tests02", "Tests03", "Tests04", "Tests05", "Tests06", "Tests07",
+  "Tests08", "Tests09", "Tests10", "TightSet", "TrackedTime", "TreeRecord", "Trial",
+  "TriangleCaps", "TriangleCost", "TriangleMass", "TriangleVolumes", "Triangles", "TripleCost",
+  "TripleTriangle", "TrueTree", "Truncated", "TwoCases", "TwoClasses", "TwoMates", "TwoSides",
+  "UniformCharges", "UniformLabels", "UniformSup", "UnionBound", "UnionClearance",
+  "VerifiedSchedule", "VertexPrices", "Visit", "VisitIntegral", "VolTools", "WindowBound",
+  "WindowRows", "WingCoverage", "WingExtension", "WingLines", "WingMixed", "WingOrder",
+  "WingPair", "Withdrawals", "WitnessGraph", "WordCells", "WordExchange", "WordWindow",
+]
+
+[[input_file]]
+name = "rawWitness"
+path = "data/witness.json"
+
+[[lean_lib]]
+name = "Witness"
+needs = ["rawWitness"]
+moreLeanArgs = ["-DwarningAsError=true"]

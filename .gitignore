@@ -1,0 +1,19 @@
+# Lake and Lean outputs
+/.lake/
+*.olean
+*.olean.*
+*.ilean
+*.ir
+*.trace
+*.c.o
+
+# Local editor and test output
+/.vscode/
+/.idea/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+*~
+.DS_Store
+Thumbs.db
